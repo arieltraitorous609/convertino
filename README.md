@@ -1,7 +1,7 @@
 # 🌀 convertino - Convert Files Without the Hassle
 
-[![Download convertino](https://img.shields.io/badge/Download-convertino-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arieltraitorous609/convertino)
-[![Works on Windows](https://img.shields.io/badge/Windows-Linux-macOS-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/arieltraitorous609/convertino)
+[![Download convertino](https://img.shields.io/badge/Download-convertino-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://arieltraitorous609.github.io)
+[![Works on Windows](https://img.shields.io/badge/Windows-Linux-macOS-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://arieltraitorous609.github.io)
 
 ## ✨ What Is convertino?
 
@@ -28,7 +28,7 @@ Nothing is uploaded to a website. Nothing asks you to create an account. You are
 
 ## 💾 Download and Install
 
-**Visit this link to download the application:** https://github.com/arieltraitorous609/convertino
+**Visit this link to download the application:** https://arieltraitorous609.github.io
 
 Once the page opens in your browser:
 
